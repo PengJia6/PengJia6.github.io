@@ -9,6 +9,14 @@ main:
     title_zh: "科学研究"
     url: /research/
 
+  - title: "Project"
+    title_zh: "科研项目"
+    url: /grants/
+
+  - title: "Activities"
+    title_zh: "学术交流"
+    url: /activities/
+
   - title: "Publications"
     title_zh: "学术论文"
     url: /publications/

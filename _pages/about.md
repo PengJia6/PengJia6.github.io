@@ -49,7 +49,7 @@ I am Peng Jia (贾鹏), a researcher at the First Affiliated Hospital of Xi'an J
 {{ intro_zh | markdownify }}
 </div>
 
-<h2 id="grants" data-en="Research grants" data-zh="科研项目">Research grants</h2>
+<h2 id="grants" data-en="Project" data-zh="科研项目">Project</h2>
 
 {% include grant-list.html %}
 

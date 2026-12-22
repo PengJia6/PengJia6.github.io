@@ -1,7 +1,6 @@
 .research-layout { --research-accent: #17689c; --research-tint: rgba(23, 104, 156, .06); display: grid; grid-template-columns: minmax(0, 1fr) 8rem; gap: 2rem; align-items: start; }
 .research-content { grid-column: 1; grid-row: 1; min-width: 0; }
 #grants, #activities { scroll-margin-top: 6rem; }
-.research-content #grants, .research-content #activities { padding-top: 2rem; border-top: 1px solid var(--global-border-color); }
 ul.grant-list, ul.activity-list { list-style: none; margin: 0 0 1.75rem; padding: 0; }
 .grant-list .grant, .activity-list li { margin: 0; padding: 1rem 0; line-height: 1.5; }
 .grant + .grant, .activity-list li + li { border-top: 1px solid var(--global-border-color); }
