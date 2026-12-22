@@ -80,8 +80,6 @@
   display: table-cell;
   vertical-align: top;
   width: 36px;
-  // set width only, for non-square avatars
-  // height: 36px;
 
   @include breakpoint($large) {
     display: block;
@@ -91,6 +89,9 @@
 
   img {
     max-width: 175px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center top;
     border-radius: 50%;
 
     @include breakpoint($large) {

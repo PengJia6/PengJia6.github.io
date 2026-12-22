@@ -1,0 +1,83 @@
+[
+  {
+    "number": "YJC20260908",
+    "title_zh": "2026年博士后科研业绩评估考核资助",
+    "title_en": "2026 Postdoctoral Research Performance Evaluation Grant",
+    "selection_zh": "西安交通大学 · 生物学",
+    "selection_en": "Xi'an Jiaotong University · Biology",
+    "role_zh": "获选",
+    "role_en": "Recipient"
+  },
+  {
+    "number": "GZB20250610",
+    "title_zh": "基于泛基因组的基因组串联重复变异检测方法开发及临床应用",
+    "title_en": "Development and clinical application of pangenome-based methods for detecting tandem repeat variation",
+    "program_zh": "国家资助博士后研究人员计划B档",
+    "program_en": "Postdoctoral Fellowship Program of CPSF (Category B)",
+    "selection_zh": "2025 年获选 · 西安交通大学 · 生物学",
+    "selection_en": "Selected in 2025 · Xi'an Jiaotong University · Biology",
+    "start": "2026-01",
+    "end": "2027-12",
+    "url": "https://gr.xjtu.edu.cn/pengjia/zh_CN/kyxm/323647/content/18330.htm#kyxm",
+    "role_en": "Principal investigator",
+    "role_zh": "主持"
+  },
+  {
+    "number": "2025M772627",
+    "title_zh": "基于泛基因组的SVA变异检测及临床应用",
+    "title_en": "Pangenome-based detection of SVA variation and its clinical applications",
+    "program_zh": "中国博士后科学基金面上项目",
+    "program_en": "China Postdoctoral Science Foundation, General Program",
+    "start": "2026-01",
+    "end": "2027-12",
+    "amount_en": "CNY 80,000",
+    "amount_zh": "8 万元",
+    "url": "https://gr.xjtu.edu.cn/pengjia/zh_CN/kyxm/323647/content/18322.htm#kyxm",
+    "role_en": "Principal investigator",
+    "role_zh": "主持"
+  },
+  {
+    "number": "32400509",
+    "title_zh": "基于全局序列特征的基因组VNTR区域变异解析算法及应用研究",
+    "title_en": "Algorithms and applications for analyzing variation in VNTR regions using global sequence features",
+    "program_zh": "国家自然科学基金项目",
+    "program_en": "National Natural Science Foundation of China",
+    "start": "2025-01",
+    "end": "2027-12",
+    "amount_en": "CNY 300,000",
+    "amount_zh": "30 万元",
+    "url": "https://gr.xjtu.edu.cn/pengjia/zh_CN/kyxm/323647/content/17874.htm#kyxm",
+    "role_en": "Principal investigator",
+    "role_zh": "主持"
+  },
+  {
+    "number": "2025YFC3410300",
+    "title_zh": "中国人群完整泛基因组图谱构建及智能解析",
+    "title_en": "Construction and intelligent analysis of a complete pangenome atlas of Chinese populations",
+    "program_zh": "国家重点研发计划“前沿生物技术专项”",
+    "program_en": "National Key R&D Program of China, Frontier Biotechnology",
+    "start": "2025-09",
+    "end": "2028-08",
+    "amount_zh": "项目总经费 1,900 万元",
+    "amount_en": "Total project funding of CNY 19,000,000",
+    "url": "https://www.kiz.ac.cn/xwzx/zhxw/202510/t20251014_7988344.html",
+    "role_zh": "项目骨干",
+    "role_en": "Key team member",
+    "status_zh": "在研",
+    "status_en": "Ongoing"
+  },
+  {
+    "number": "32430017",
+    "title_zh": "基于序列到图像转换策略的基因组序列计算框架构建",
+    "title_en": "A computational framework for genomic sequence analysis using sequence-to-image conversion",
+    "program_zh": "国家自然科学基金项目",
+    "program_en": "National Natural Science Foundation of China",
+    "start": "2025-01",
+    "end": "2027-12",
+    "amount_en": "CNY 2,180,000",
+    "amount_zh": "218 万元",
+    "url": "https://gr.xjtu.edu.cn/pengjia/zh_CN/kyxm/323647/content/17875.htm#kyxm",
+    "role_en": "Participant",
+    "role_zh": "参与"
+  }
+]

@@ -22,7 +22,7 @@ repository               : "PengJia6/PengJia6.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "peng-jia.jpg"
   name             : "Peng Jia"
   pronouns         : # example: "she/her"
   bio              : "Ph.D. | Computational Genomics"

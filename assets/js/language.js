@@ -15,6 +15,10 @@
     document.querySelectorAll('[data-en][data-zh]').forEach(function (element) {
       element.textContent = element.getAttribute('data-' + next);
     });
+    document.querySelectorAll('a[data-title-en][data-title-zh]').forEach(function (link) {
+      link.title = link.getAttribute('data-title-' + next);
+      link.setAttribute('aria-label', link.textContent + ' · ' + link.title);
+    });
     document.querySelectorAll('[data-alt-en][data-alt-zh]').forEach(function (image) {
       image.alt = image.getAttribute('data-alt-' + next);
     });

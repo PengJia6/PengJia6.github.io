@@ -1,0 +1,18 @@
+<ul class="activity-list">
+{% for activity in site.data.activities %}
+<li>
+<strong data-en="{{ activity.title_en | escape }}" data-zh="{{ activity.title_zh | escape }}">{{ activity.title_en | escape }}</strong>
+<div class="activity-details">
+{% if activity.role_en %}
+<span data-en="{{ activity.role_en | escape }}" data-zh="{{ activity.role_zh | escape }}">{{ activity.role_en | escape }}</span>
+{% endif %}
+{% for link in activity.links %}
+<a href="{{ link.url | escape }}"
+   data-en="Report {{ forloop.index }}" data-zh="报道{{ forloop.index }}"
+   data-title-en="{{ link.label_en | escape }}" data-title-zh="{{ link.label_zh | escape }}"
+   title="{{ link.label_en | escape }}" aria-label="Report {{ forloop.index }} · {{ link.label_en | escape }}">Report {{ forloop.index }}</a>
+{% endfor %}
+</div>
+</li>
+{% endfor %}
+</ul>

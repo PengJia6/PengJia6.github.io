@@ -7,12 +7,16 @@ author_profile: true
 ---
 
 <div class="research-layout">
-<nav class="research-toc" aria-label="Research topics / 研究方向">
+{% assign grants_number = site.data.research.size | plus: 1 | prepend: '0' %}
+{% assign activities_number = site.data.research.size | plus: 2 | prepend: '0' %}
+<nav class="research-toc" aria-label="On this page / 本页目录">
 <h2 data-en="On this page" data-zh="本页目录">On this page</h2>
 <ul>
 {% for topic in site.data.research %}
 <li><a href="#{{ topic.id }}"><span class="research-toc__number" aria-hidden="true">0{{ forloop.index }}</span><span data-en="{{ topic.nav_en | escape }}" data-zh="{{ topic.nav_zh | escape }}">{{ topic.nav_en | escape }}</span></a></li>
 {% endfor %}
+<li><a href="#grants"><span class="research-toc__number" aria-hidden="true">{{ grants_number }}</span><span data-en="Research grants" data-zh="科研项目">Research grants</span></a></li>
+<li><a href="#activities"><span class="research-toc__number" aria-hidden="true">{{ activities_number }}</span><span data-en="Activities and honors" data-zh="学术交流与荣誉">Activities and honors</span></a></li>
 </ul>
 </nav>
 <div class="research-content">
@@ -57,5 +61,19 @@ author_profile: true
 {% endfor %}
 </section>
 {% endfor %}
+<section id="grants" aria-labelledby="grants-title">
+<header class="research-topic__header">
+<span class="research-topic__number" aria-hidden="true">{{ grants_number }}</span>
+<h2 id="grants-title" data-en="Research grants" data-zh="科研项目">Research grants</h2>
+</header>
+{% include grant-list.html details=true %}
+</section>
+<section id="activities" aria-labelledby="activities-title">
+<header class="research-topic__header">
+<span class="research-topic__number" aria-hidden="true">{{ activities_number }}</span>
+<h2 id="activities-title" data-en="Academic activities and honors" data-zh="学术交流与荣誉">Academic activities and honors</h2>
+</header>
+{% include activity-list.html %}
+</section>
 </div>
 </div>

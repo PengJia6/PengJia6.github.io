@@ -1,0 +1,30 @@
+<ul class="grant-list">
+{% for grant in site.data.grants %}
+<li class="grant">
+<div class="grant__meta">
+<span class="grant__role" data-en="{{ grant.role_en | escape }}" data-zh="{{ grant.role_zh | escape }}">{{ grant.role_en | escape }}</span>
+{% if grant.start and grant.end %}
+<span class="grant__dates"><time datetime="{{ grant.start }}">{{ grant.start | replace: '-', '.' }}</time> – <time datetime="{{ grant.end }}">{{ grant.end | replace: '-', '.' }}</time></span>
+{% endif %}
+<span>{{ grant.number | escape }}</span>
+{% if grant.status_en %}
+<span class="grant__status" data-en="{{ grant.status_en | escape }}" data-zh="{{ grant.status_zh | escape }}">{{ grant.status_en | escape }}</span>
+{% endif %}
+</div>
+{% if grant.url %}
+<a class="grant__title" href="{{ grant.url | escape }}" data-en="{{ grant.title_en | escape }}" data-zh="{{ grant.title_zh | escape }}">{{ grant.title_en | escape }}</a>
+{% else %}
+<span class="grant__title" data-en="{{ grant.title_en | escape }}" data-zh="{{ grant.title_zh | escape }}">{{ grant.title_en | escape }}</span>
+{% endif %}
+{% if grant.program_en %}
+<div class="grant__program">
+<span data-en="{{ grant.program_en | escape }}" data-zh="{{ grant.program_zh | escape }}">{{ grant.program_en | escape }}</span>
+{% if include.details and grant.amount_en %}<span class="grant__amount" data-en="{{ grant.amount_en | escape }}" data-zh="{{ grant.amount_zh | escape }}">{{ grant.amount_en | escape }}</span>{% endif %}
+</div>
+{% endif %}
+{% if grant.selection_en %}
+<div class="grant__selection" data-en="{{ grant.selection_en | escape }}" data-zh="{{ grant.selection_zh | escape }}">{{ grant.selection_en | escape }}</div>
+{% endif %}
+</li>
+{% endfor %}
+</ul>
