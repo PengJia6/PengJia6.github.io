@@ -49,14 +49,6 @@ I am Peng Jia (贾鹏), a researcher at the First Affiliated Hospital of Xi'an J
 {{ intro_zh | markdownify }}
 </div>
 
-<h2 id="grants" data-en="Project" data-zh="科研项目">Project</h2>
-
-{% include grant-list.html %}
-
-<h2 id="activities" data-en="Academic activities and honors" data-zh="学术交流与荣誉">Academic activities and honors</h2>
-
-{% include activity-list.html %}
-
 <h2 data-en="Selected publications" data-zh="代表性论文">Selected publications</h2>
 
 

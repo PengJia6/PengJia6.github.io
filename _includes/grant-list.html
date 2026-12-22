@@ -11,11 +11,7 @@
 <span class="grant__status" data-en="{{ grant.status_en | escape }}" data-zh="{{ grant.status_zh | escape }}">{{ grant.status_en | escape }}</span>
 {% endif %}
 </div>
-{% if grant.url %}
-<a class="grant__title" href="{{ grant.url | escape }}" data-en="{{ grant.title_en | escape }}" data-zh="{{ grant.title_zh | escape }}">{{ grant.title_en | escape }}</a>
-{% else %}
 <span class="grant__title" data-en="{{ grant.title_en | escape }}" data-zh="{{ grant.title_zh | escape }}">{{ grant.title_en | escape }}</span>
-{% endif %}
 {% if grant.program_en %}
 <div class="grant__program">
 <span data-en="{{ grant.program_en | escape }}" data-zh="{{ grant.program_zh | escape }}">{{ grant.program_en | escape }}</span>
